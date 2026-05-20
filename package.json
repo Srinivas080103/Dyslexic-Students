@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Personalized education through adaptive learning systems is a complex and ongoing research challenge, primarily due to the difficulty of achieving real-time adaptability and accurate learner profiling.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Srinivas080103/Dyslexic-Students.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Srinivas080103/Dyslexic-Students/issues"
+  },
+  "homepage": "https://github.com/Srinivas080103/Dyslexic-Students#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
